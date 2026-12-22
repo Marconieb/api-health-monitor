@@ -20,3 +20,11 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/Marconieb/api-health-monitor"
+Repository = "https://github.com/Marconieb/api-health-monitor"
+Issues = "https://github.com/Marconieb/api-health-monitor/issues"
