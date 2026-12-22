@@ -24,8 +24,8 @@ api-health-monitor --file urls.txt --timeout 3 --json report.json
 
 ## Development
 ```bash
-python -m pip install -e . pytest
-pytest
+python -m pip install -e ".[test]"
+python -m pytest
 ```
 
 This is a one-shot checker, not a distributed uptime platform. It does not schedule recurring checks or send alerts. Only test endpoints you are authorized to access.
@@ -35,3 +35,7 @@ Concurrent checks, history storage, recurring monitoring, and alert integrations
 
 ## License
 MIT. See [LICENSE](LICENSE).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and bug-report guidance.
